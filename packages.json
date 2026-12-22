@@ -1,4 +1,9 @@
 {
   "version": 1,
-  "packages": []
+  "packages": [],
+  "settings": {
+    "campaign": {
+      "top_teams": 30
+    }
+  }
 }
