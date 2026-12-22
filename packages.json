@@ -1,15 +1,4 @@
 {
   "version": 1,
-  "packages": [
-    {
-      "id": "test-temp-pack",
-      "name": "Test Temp Pack",
-      "type": "regular",
-      "draw_count": 1,
-      "players": [
-        22124816
-      ],
-      "enabled": true
-    }
-  ]
+  "packages": []
 }
