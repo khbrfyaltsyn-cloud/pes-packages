@@ -24,14 +24,5 @@
       ],
       "enabled": true
     }
-  ],
-  "settings": {
-    "event": {
-      "opponent_team_ids": [
-        108,
-        109,
-        103
-      ]
-    }
-  }
+  ]
 }
