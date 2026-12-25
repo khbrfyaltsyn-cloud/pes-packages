@@ -23,6 +23,16 @@
         129081519
       ],
       "enabled": true
+    },
+    {
+      "id": "vinicius-jr-8eb2",
+      "name": "VINICIUS JR",
+      "type": "special",
+      "draw_count": 1,
+      "players": [
+        147966263
+      ],
+      "enabled": true
     }
   ],
   "settings": {
