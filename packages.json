@@ -33,6 +33,16 @@
         147966263
       ],
       "enabled": true
+    },
+    {
+      "id": "ferran-torres-0703",
+      "name": "FERRAN TORRES",
+      "type": "special",
+      "draw_count": 1,
+      "players": [
+        150900
+      ],
+      "enabled": true
     }
   ],
   "settings": {
