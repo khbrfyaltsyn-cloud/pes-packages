@@ -43,16 +43,6 @@
         150900
       ],
       "enabled": true
-    },
-    {
-      "id": "marwan-attia-efdf",
-      "name": "MARWAN ATTIA",
-      "type": "special",
-      "draw_count": 1,
-      "players": [
-        150901
-      ],
-      "enabled": false
     }
   ],
   "settings": {
