@@ -54,6 +54,18 @@
         150901
       ],
       "enabled": true
+    },
+    {
+      "id": "ferran-marwan-emam-4ca4",
+      "name": "FERRAN + MARWAN + EMAM",
+      "type": "special",
+      "draw_count": 3,
+      "players": [
+        150900,
+        150901,
+        150902
+      ],
+      "enabled": false
     }
   ],
   "settings": {
