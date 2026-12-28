@@ -66,6 +66,19 @@
         150902
       ],
       "enabled": true
+    },
+    {
+      "id": "ferran-marwan-emam-wesam-3224",
+      "name": "FERRAN + MARWAN + EMAM + WESAM",
+      "type": "special",
+      "draw_count": 3,
+      "players": [
+        150900,
+        150901,
+        150902,
+        150903
+      ],
+      "enabled": false
     }
   ],
   "settings": {
