@@ -93,6 +93,22 @@
         150904
       ],
       "enabled": true
+    },
+    {
+      "id": "friends-8e73",
+      "name": "FRIENDS",
+      "type": "special",
+      "draw_count": 3,
+      "players": [
+        150905,
+        150906,
+        150907,
+        150908,
+        150909,
+        150910,
+        150911
+      ],
+      "enabled": false
     }
   ],
   "settings": {
