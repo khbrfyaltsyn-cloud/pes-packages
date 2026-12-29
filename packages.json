@@ -178,6 +178,16 @@
         150903
       ],
       "enabled": true
+    },
+    {
+      "id": "wesam-abou-ali-iconic-4148",
+      "name": "WESAM ABOU ALI",
+      "type": "special",
+      "draw_count": 1,
+      "players": [
+        140691
+      ],
+      "enabled": true
     }
   ],
   "settings": {
