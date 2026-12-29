@@ -168,6 +168,16 @@
         815
       ],
       "enabled": true
+    },
+    {
+      "id": "wesam-abou-ali-9597",
+      "name": "WESAM ABOU ALI",
+      "type": "special",
+      "draw_count": 1,
+      "players": [
+        150903
+      ],
+      "enabled": true
     }
   ],
   "settings": {
