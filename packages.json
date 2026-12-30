@@ -188,6 +188,16 @@
         140691
       ],
       "enabled": false
+    },
+    {
+      "id": "mbappe-4a9b",
+      "name": "MBAPPE",
+      "type": "special",
+      "draw_count": 1,
+      "players": [
+        2826
+      ],
+      "enabled": true
     }
   ],
   "settings": {
