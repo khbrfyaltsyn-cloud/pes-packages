@@ -198,6 +198,17 @@
         2826
       ],
       "enabled": true
+    },
+    {
+      "id": "mbappe-vinicius-7c1e",
+      "name": "MBAPPE + VINICIUS",
+      "type": "special",
+      "draw_count": 2,
+      "players": [
+        2826,
+        141598
+      ],
+      "enabled": true
     }
   ],
   "settings": {
